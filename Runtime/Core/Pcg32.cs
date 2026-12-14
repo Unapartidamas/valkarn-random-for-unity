@@ -32,7 +32,7 @@ namespace UnaPartidaMas.Valkarn.Random
     /// <para><b>Not cryptographically secure.</b></para>
     /// <para><b>Mutable struct.</b> Store in a field or pass by <c>ref</c>.</para>
     /// </summary>
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct Pcg32
     {
         const ulong Multiplier = 6364136223846793005UL;

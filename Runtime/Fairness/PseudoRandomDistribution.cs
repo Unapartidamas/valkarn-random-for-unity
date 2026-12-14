@@ -15,7 +15,7 @@ using System.Runtime.InteropServices;
 
 namespace UnaPartidaMas.Valkarn.Random.Fairness
 {
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct PseudoRandomDistribution
     {
         float cValue;

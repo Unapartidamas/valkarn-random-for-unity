@@ -21,7 +21,7 @@ namespace UnaPartidaMas.Valkarn.Random.Fairness
     /// Incrementally extensible, parameter-free, minimum packing distance ~1/sqrt(n).
     /// Superior to Halton in higher dimensions.
     /// </summary>
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct R2Sequence
     {
         // Plastic constant φ₂ = 1.32471795724474602596...

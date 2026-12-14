@@ -11,6 +11,7 @@
 
 using System;
 using System.Runtime.CompilerServices;
+using UnaPartidaMas.Valkarn.Random.Internal;
 
 namespace UnaPartidaMas.Valkarn.Random.Selection
 {
@@ -35,7 +36,7 @@ namespace UnaPartidaMas.Valkarn.Random.Selection
                 float u = rng.NextFloatNonZero(); // (0, 1] to avoid log(0)
                 // key = u^(1/w) = exp(log(u) / w)
                 // Higher weight → larger key → earlier position
-                keys[i] = MathF.Exp(MathF.Log(u) / MathF.Max(weights[i], float.Epsilon));
+                keys[i] = (float)DeterministicMath.ExpD(DeterministicMath.LogD(u) / MathF.Max(weights[i], float.Epsilon));
             }
 
             // Sort items by key descending (largest key first)
@@ -58,7 +59,7 @@ namespace UnaPartidaMas.Valkarn.Random.Selection
             for (int i = 0; i < n; i++)
             {
                 float u = rng.NextFloatNonZero();
-                keys[i] = MathF.Exp(MathF.Log(u) / MathF.Max(weights[i], float.Epsilon));
+                keys[i] = (float)DeterministicMath.ExpD(DeterministicMath.LogD(u) / MathF.Max(weights[i], float.Epsilon));
                 indices[i] = i;
             }
 

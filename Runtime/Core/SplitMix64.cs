@@ -14,7 +14,7 @@ using System.Runtime.InteropServices;
 
 namespace UnaPartidaMas.Valkarn.Random
 {
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct SplitMix64
     {
         ulong state;

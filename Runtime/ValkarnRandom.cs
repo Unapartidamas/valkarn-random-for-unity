@@ -31,7 +31,7 @@ namespace UnaPartidaMas.Valkarn.Random
     /// <para><b>Not thread-safe.</b> Each thread must own its instance. Use Fork() for parallelism.</para>
     /// <para><b>Mutable struct.</b> Always store in a field or pass by <c>ref</c>.</para>
     /// </summary>
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct ValkarnRandom
     {
         Pcg32 rng;

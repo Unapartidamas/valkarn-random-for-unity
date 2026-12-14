@@ -32,7 +32,7 @@ Add to your `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.unapartidamas.valkarn.random": "https://github.com/unapartidamas/valkarn-random.git"
+    "com.unapartidamas.valkarn.random": "https://github.com/unapartidamas/valkarn-random-for-unity.git"
   }
 }
 ```

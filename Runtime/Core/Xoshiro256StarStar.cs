@@ -18,7 +18,7 @@ using UnaPartidaMas.Valkarn.Random.Internal;
 
 namespace UnaPartidaMas.Valkarn.Random
 {
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct Xoshiro256StarStar
     {
         ulong s0, s1, s2, s3;

@@ -10,6 +10,7 @@
 
 using System;
 using System.Runtime.CompilerServices;
+using UnaPartidaMas.Valkarn.Random.Internal;
 
 namespace UnaPartidaMas.Valkarn.Random.Distributions
 {
@@ -25,7 +26,7 @@ namespace UnaPartidaMas.Valkarn.Random.Distributions
         {
             if (rate <= 0f)
                 throw new ArgumentOutOfRangeException(nameof(rate), rate, "Rate must be positive.");
-            return -MathF.Log(rng.NextFloatNonZero()) / rate;
+            return (float)(-DeterministicMath.LogD(rng.NextFloatNonZero()) / rate);
         }
     }
 }

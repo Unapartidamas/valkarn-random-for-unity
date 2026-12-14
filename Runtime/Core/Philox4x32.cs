@@ -17,7 +17,7 @@ using System.Runtime.InteropServices;
 
 namespace UnaPartidaMas.Valkarn.Random
 {
-    [StructLayout(LayoutKind.Auto)]
+    [StructLayout(LayoutKind.Sequential)]
     public struct Philox4x32
     {
         const uint MulConstA = 0xD2511F53U;

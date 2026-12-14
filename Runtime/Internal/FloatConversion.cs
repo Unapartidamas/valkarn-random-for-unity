@@ -7,6 +7,22 @@ namespace UnaPartidaMas.Valkarn.Random.Internal
 {
     internal static class FloatConversion
     {
+        /// <summary>The bits of a float (no conversion).</summary>
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
+        internal static unsafe uint AsUInt(float value) => *(uint*)&value;
+
+        /// <summary>The float with these bits (no conversion).</summary>
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
+        internal static unsafe float AsFloat(uint value) => *(float*)&value;
+
+        /// <summary>The bits of a double (no conversion).</summary>
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
+        internal static unsafe ulong AsULong(double value) => *(ulong*)&value;
+
+        /// <summary>The double with these bits (no conversion).</summary>
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
+        internal static unsafe double AsDouble(ulong value) => *(double*)&value;
+
         const float Inv24 = 1f / 16777216f;        // 1 / 2^24 — for unsigned 24-bit [0,1)
         const float Inv23 = 1f / 8388608f;         // 1 / 2^23 — for signed 24-bit [-1,1)
         const double Inv53 = 1.0 / 9007199254740992.0; // 1 / 2^53
